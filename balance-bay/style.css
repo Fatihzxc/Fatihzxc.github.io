@@ -1,0 +1,203 @@
+/* Balance Bay closed test pages.
+   Colors are the interface palette of docs/art-direction.md ("Arayüz takımı" and "Çevre paleti").
+   Nothing is loaded from another site: no web fonts, scripts, images, cookies or analytics. */
+
+:root {
+  --navy: #142640;
+  --navy-panel: #1a2e4d;
+  --cream: #f7edd6;
+  --cream-shade: #e6d6b8;
+  --ink: #1a2942;
+  --ink-soft: #4d6180;
+  --text: #fcf7eb;
+  --green: #2ba375;
+  --slate: #4d668f;
+  --amber: #fabd38;
+  --sea-deep: #0a2b54;
+  --sea-shallow: #47c2c2;
+  --sky: #6b9edb;
+  --horizon: #ffd4a8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background: linear-gradient(var(--horizon), var(--sky) 30%, var(--sea-deep) 75%);
+}
+
+.site-header {
+  padding: 20px 16px 8px;
+  text-align: center;
+  color: var(--text);
+}
+
+.icon {
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.wordmark {
+  display: inline-block;
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.lang {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.lang a,
+.lang span {
+  display: inline-block;
+  min-height: 44px;
+  margin: 0 2px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  color: var(--text);
+  background: var(--navy-panel);
+  text-decoration: none;
+}
+
+.lang [aria-current] {
+  background: var(--slate);
+  font-weight: 700;
+}
+
+.lang a:hover,
+.lang a:focus {
+  background: var(--slate);
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 8px 16px 32px;
+}
+
+.card {
+  margin: 16px 0;
+  padding: 24px 20px;
+  border-radius: 20px;
+  background: var(--cream);
+  box-shadow: 0 8px 0 var(--cream-shade);
+}
+
+.card h1 {
+  margin: 0 0 12px;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.card h2 {
+  margin: 28px 0 8px;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.card p,
+.card li {
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+}
+
+.card strong {
+  color: var(--ink);
+}
+
+.card ul {
+  padding-left: 1.2rem;
+}
+
+.card li {
+  margin: 6px 0;
+}
+
+.card a {
+  color: var(--slate);
+  font-weight: 700;
+  text-decoration: underline;
+  min-height: 44px;
+  display: inline-block;
+  padding: 10px 0;
+}
+
+.notice {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--navy);
+  color: var(--text);
+}
+
+.notice strong {
+  color: var(--amber);
+}
+
+.button {
+  display: block;
+  width: 100%;
+  min-height: 56px;
+  margin: 20px 0 8px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--green);
+  color: var(--navy);
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #1f7a56;
+}
+
+.button:hover,
+.button:focus {
+  background: #34b383;
+}
+
+.small {
+  font-size: 0.95rem;
+}
+
+code {
+  font-size: 0.95em;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--cream-shade);
+  color: var(--ink);
+}
+
+/* A value the user must fill before publishing (<<like this>>). */
+.todo {
+  padding: 0 4px;
+  border-radius: 4px;
+  background: var(--amber);
+  color: var(--ink);
+}
+
+.site-footer {
+  padding: 16px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.site-footer a {
+  color: var(--text);
+}
